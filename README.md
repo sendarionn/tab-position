@@ -1,6 +1,6 @@
 # tab-position
 
-Chrome で新しく開くタブの位置を変更する Manifest V3 拡張機能
+Chrome で新しく開くタブの位置を変更する Manifest V3 拡張機能。
 
 ## Chrome に読み込む
 
